@@ -481,5 +481,19 @@
     "sent_at": "2026-11-25T16:55:15.158Z",
     "due_date": "2026-11-28",
     "status": "sent"
+  },
+  {
+    "id": 70,
+    "client_id": 6,
+    "sent_at": "2026-11-30T02:01:57.202Z",
+    "due_date": "2026-11-28",
+    "status": "sent"
+  },
+  {
+    "id": 71,
+    "client_id": 13,
+    "sent_at": "2026-11-30T02:03:05.020Z",
+    "due_date": "2026-11-10",
+    "status": "sent"
   }
 ]

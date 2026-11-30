@@ -16498,5 +16498,25 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-11-24T14:36:03.636Z"
+  },
+  {
+    "id": 1664,
+    "phone": "5514996075744",
+    "direction": "outbound",
+    "body": "Olá, DanielRicardo! 👋 Passando pra lembrar que seu plano vence dia *28/11/2026*. Quer renovar? É só me avisar! 😊",
+    "answered_by": "manual_reminder",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-11-30T02:01:57.019Z"
+  },
+  {
+    "id": 1665,
+    "phone": "556799645035",
+    "direction": "outbound",
+    "body": "Olá, PamelaRoberta! 👋 Passando pra lembrar que seu plano vence dia *10/11/2026*. Quer renovar? É só me avisar! 😊",
+    "answered_by": "manual_reminder",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-11-30T02:03:04.844Z"
   }
 ]
