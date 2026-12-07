@@ -523,5 +523,19 @@
     "sent_at": "2026-12-05T16:45:53.154Z",
     "due_date": "2026-11-28",
     "status": "sent"
+  },
+  {
+    "id": 76,
+    "client_id": 16,
+    "sent_at": "2026-12-07T12:03:20.539Z",
+    "due_date": "2026-12-10",
+    "status": "sent"
+  },
+  {
+    "id": 77,
+    "client_id": 37,
+    "sent_at": "2026-12-07T12:03:22.058Z",
+    "due_date": "2026-12-10",
+    "status": "sent"
   }
 ]

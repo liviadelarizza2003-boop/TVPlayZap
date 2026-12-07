@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T15:21:02.804Z",
+  "generatedAt": "2026-12-07T18:40:50.882Z",
   "tables": {
     "config": 18,
     "clients": 23,
     "faq": 4,
     "faq_candidates": 13,
     "client_candidates": 21,
-    "renewal_notifications": 75,
+    "renewal_notifications": 77,
     "human_pauses": 14,
     "messages_log": 1655
   }
