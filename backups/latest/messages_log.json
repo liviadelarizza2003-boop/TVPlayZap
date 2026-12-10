@@ -16548,5 +16548,15 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-05T16:45:52.975Z"
+  },
+  {
+    "id": 1669,
+    "phone": "14998276213",
+    "direction": "outbound",
+    "body": "Olá, Patricia frutuoso! 👋 Passando pra lembrar que seu plano vence dia *10/12/2026*. Quer renovar? É só me avisar! 😊",
+    "answered_by": "manual_reminder",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-10T15:48:08.316Z"
   }
 ]
