@@ -16558,5 +16558,45 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-10T15:48:08.316Z"
+  },
+  {
+    "id": 1670,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-14T01:59:30.747Z"
+  },
+  {
+    "id": 1671,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "Ola",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-14T01:59:30.751Z"
+  },
+  {
+    "id": 1672,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "Tudo bem?",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-14T01:59:32.701Z"
+  },
+  {
+    "id": 1673,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "📺✨ CONHEÇA O TV PLAY!\nSeu entretenimento completo em um só lugar! ❤️\nCom o TV PLAY, você tem acesso a uma grande variedade de canais, filmes e séries para aproveitar seus momentos de lazer, tudo de forma prática e fácil!\n🍿 Filmes para todos os gostos\n📡 Canais variados\n🎬 Séries para maratonar\n🏠 Entretenimento para toda a família!\n💰 Por apenas R$ 30,00 por mês!\n🎁 E tem mais: você pode experimentar com nosso teste grátis antes de assinar!",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-14T01:59:33.420Z"
   }
 ]
