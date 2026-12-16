@@ -16598,5 +16598,45 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-14T01:59:33.420Z"
+  },
+  {
+    "id": 1674,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "Você sabia que pode aproveitar o TV PLAY em diferentes aparelhos?\n📺 Smart TV\n📱 Celular\n📲 Tablet\nÉ isso mesmo! Você escolhe onde prefere assistir e aproveita seus canais, filmes e séries com praticidade!\n🔑 E não se preocupe com a ativação!\nEu forneço as coordenadas necessárias para ativar o serviço e te ajudo nesse processo",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-15T00:49:52.580Z"
+  },
+  {
+    "id": 1675,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "Sim",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-15T00:49:53.123Z"
+  },
+  {
+    "id": 1676,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "📺✨ VAMOS CONFIGURAR SEU TV PLAY!\n\nPara que eu possa te orientar certinho e indicar o que fazer para ativar o TV PLAY na sua televisão, preciso que você me envie:\n\n📸 1. Foto da tela da TV\nAbra a janela de aplicativos da sua televisão e tire uma foto mostrando os aplicativos disponíveis.\n\n🎮 2. Foto do controle remoto\nAssim consigo identificar os botões e te orientar melhor.\n\n📺 3. Marca da sua TV\nExemplo: Samsung, LG, Philco, TCL, AOC, entre outras.\n\nAssim que receber essas informações, vou verificar a compatibilidade e te indicar o procedimento correto para continuar! ❤️\n\n📲 TV PLAY — Atendimento personalizado para você!",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-15T00:49:53.308Z"
+  },
+  {
+    "id": 1677,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "Tudo bem",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-15T00:49:53.665Z"
   }
 ]
