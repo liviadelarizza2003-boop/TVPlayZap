@@ -16638,5 +16638,115 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-15T00:49:53.665Z"
+  },
+  {
+    "id": 1678,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:38.622Z"
+  },
+  {
+    "id": 1679,
+    "phone": "551135224808",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:38.983Z"
+  },
+  {
+    "id": 1680,
+    "phone": "5514997881918",
+    "direction": "outbound",
+    "body": "Bom dia \nObrigada",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:39.519Z"
+  },
+  {
+    "id": 1681,
+    "phone": "5514991049197",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:42.170Z"
+  },
+  {
+    "id": 1682,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Bom dia",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:42.516Z"
+  },
+  {
+    "id": 1683,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Acabei de mexer",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:43.543Z"
+  },
+  {
+    "id": 1684,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Vou mexer aqui de novo",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:43.695Z"
+  },
+  {
+    "id": 1685,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Colocou SBT sp?",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:44.030Z"
+  },
+  {
+    "id": 1686,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Talvez tenha que atualizar",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:44.086Z"
+  },
+  {
+    "id": 1687,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Sim",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:44.630Z"
+  },
+  {
+    "id": 1688,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Pode acessar o canal",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-16T17:01:45.889Z"
   }
 ]
