@@ -16748,5 +16748,15 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-16T17:01:45.889Z"
+  },
+  {
+    "id": 1689,
+    "phone": "554792830293",
+    "direction": "outbound",
+    "body": "*Confirmação de Renovação*\n\n✅ Usuário: ArielFontanive\n🗓️ Próximo Vencimento: 17/01/2027 23:59:59",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-17T12:32:37.615Z"
   }
 ]
