@@ -16758,5 +16758,25 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-17T12:32:37.615Z"
+  },
+  {
+    "id": 1690,
+    "phone": "5514998877646",
+    "direction": "outbound",
+    "body": "Tenho \nInsta e Facebook",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-20T11:45:48.329Z"
+  },
+  {
+    "id": 1691,
+    "phone": "5514998877646",
+    "direction": "outbound",
+    "body": "https://www.instagram.com/play__tv1?jplx=MWs2aXFrZHUwZDBqYw==",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-20T11:45:48.497Z"
   }
 ]
