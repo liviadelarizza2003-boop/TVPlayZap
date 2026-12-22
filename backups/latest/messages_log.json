@@ -16778,5 +16778,25 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-20T11:45:48.497Z"
+  },
+  {
+    "id": 1692,
+    "phone": "5514997342956",
+    "direction": "outbound",
+    "body": "Consegue desligar a internet da parede",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-21T23:50:11.371Z"
+  },
+  {
+    "id": 1693,
+    "phone": "5513996820969",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-21T23:50:12.083Z"
   }
 ]
