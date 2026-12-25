@@ -16798,5 +16798,15 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-21T23:50:12.083Z"
+  },
+  {
+    "id": 1694,
+    "phone": "5514997881918",
+    "direction": "outbound",
+    "body": "Bom dia \nObrigada",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-24T13:25:40.639Z"
   }
 ]
