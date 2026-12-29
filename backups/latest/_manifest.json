@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:53.321Z",
+  "generatedAt": "2026-12-29T14:40:14.514Z",
   "tables": {
     "config": 18,
     "clients": 23,
@@ -8,6 +8,6 @@
     "client_candidates": 21,
     "renewal_notifications": 82,
     "human_pauses": 22,
-    "messages_log": 1697
+    "messages_log": 1699
   }
 }

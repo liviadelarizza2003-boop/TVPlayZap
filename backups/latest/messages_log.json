@@ -16968,5 +16968,25 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-27T02:37:37.526Z"
+  },
+  {
+    "id": 1711,
+    "phone": "5514996589370",
+    "direction": "outbound",
+    "body": "Boa noite",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-28T15:46:55.431Z"
+  },
+  {
+    "id": 1712,
+    "phone": "5514998877646",
+    "direction": "outbound",
+    "body": "Fiz cartãozinho também",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2026-12-28T15:46:56.053Z"
   }
 ]
