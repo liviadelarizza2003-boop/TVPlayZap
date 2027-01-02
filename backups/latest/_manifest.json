@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T14:38:12.750Z",
+  "generatedAt": "2027-01-02T13:10:40.680Z",
   "tables": {
     "config": 18,
     "clients": 23,
     "faq": 4,
     "faq_candidates": 13,
     "client_candidates": 21,
-    "renewal_notifications": 82,
+    "renewal_notifications": 84,
     "human_pauses": 23,
-    "messages_log": 1707
+    "messages_log": 1712
   }
 }

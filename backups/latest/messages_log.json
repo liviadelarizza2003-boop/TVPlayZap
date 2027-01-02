@@ -17068,5 +17068,55 @@
     "faq_id": null,
     "confidence": null,
     "sent_at": "2026-12-29T22:56:24.845Z"
+  },
+  {
+    "id": 1721,
+    "phone": "5511947822146",
+    "direction": "outbound",
+    "body": "Ola",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2027-01-01T14:38:53.378Z"
+  },
+  {
+    "id": 1722,
+    "phone": "5514996589370",
+    "direction": "outbound",
+    "body": "Claro \nPasso sim",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2027-01-01T14:38:53.732Z"
+  },
+  {
+    "id": 1723,
+    "phone": "556132073332",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2027-01-01T14:38:54.267Z"
+  },
+  {
+    "id": 1724,
+    "phone": "5514996589370",
+    "direction": "outbound",
+    "body": "Combinado Cido",
+    "answered_by": "human_manual",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2027-01-01T14:38:54.800Z"
+  },
+  {
+    "id": 1725,
+    "phone": "5511941026852",
+    "direction": "outbound",
+    "body": "‎Tv Play agradece seu contato!\nEstamos à disposição para te servir com os melhores canais para sua tv !😀",
+    "answered_by": "whatsapp_auto",
+    "faq_id": null,
+    "confidence": null,
+    "sent_at": "2027-01-01T14:39:06.395Z"
   }
 ]
